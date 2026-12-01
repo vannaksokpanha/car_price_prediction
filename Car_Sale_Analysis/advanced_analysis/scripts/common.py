@@ -13,7 +13,7 @@ import seaborn as sns
 from matplotlib.figure import Figure
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DATA_PATH = PROJECT_ROOT / "data" / "final_destination.csv"
+DATA_PATH = PROJECT_ROOT / "data" / "processed" / "final_destination.csv"
 RAW_FALLBACK_PATH = PROJECT_ROOT / "data" / "raw" / "final_destination.csv"
 OUTPUT_FIG_DIR = PROJECT_ROOT / "outputs" / "advanced_analysis"
 OUTPUT_REPORT_DIR = PROJECT_ROOT / "outputs" / "reports"
